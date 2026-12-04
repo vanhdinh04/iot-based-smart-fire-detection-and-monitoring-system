@@ -30,7 +30,7 @@ docs/images/                  Schematic and PCB reference images
 
 ## Hardware
 
-### Node 1 — Sensor and alarm PCB
+### Node 1 - Sensor and alarm PCB
 
 - ESP32 development board
 - DHT22 temperature/humidity sensor
