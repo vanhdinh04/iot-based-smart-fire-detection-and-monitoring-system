@@ -40,7 +40,7 @@ docs/images/                  Schematic and PCB reference images
 - Alarm LED, Wi-Fi status LED, buzzer and transistor driver
 - DC input and LM2596 step-down supply as shown in the schematic
 
-### Node 2 — Camera
+### Node 2 - Camera
 
 - ESP32-CAM board
 - OV2640 camera module
@@ -50,7 +50,7 @@ docs/images/                  Schematic and PCB reference images
 
 See [the wiring guide](docs/wiring.md) and [the main-board schematic image](docs/images/main_board_schematic.jpg). The pin table reflects the current firmware and supplied schematic. Check it against the physical board before powering the circuit.
 
-### Main board — firmware pin assignments
+### Main board - firmware pin assignments
 
 | Signal | ESP32 connection |
 |---|---:|
