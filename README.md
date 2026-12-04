@@ -2,8 +2,6 @@
 
 A two-node IoT prototype for fire-risk monitoring, local alarms, remote dashboards, and scene-image email alerts.
 
-> **Prototype notice:** This project is for educational and experimental use. It is not a certified fire alarm and must not be used as the only life-safety system.
-
 ## System overview
 
 Node 1 reads temperature/humidity, gas, and flame sensors. It calculates a risk score, manages the NORMAL/WARNING/FIRE state machine, drives the OLED/LED/buzzer indicators, publishes sensor data and alarms through HiveMQ Cloud, and updates the Blynk dashboard.
@@ -137,10 +135,4 @@ These are reported prototype bench-test results, not a certification or a guaran
 - Email delivery takes about 50–55 seconds in the reported trials.
 - Sensor thresholds and response times depend on calibration, placement, environment, and board variant.
 
-## Altium source files
 
-`PCB2.PcbDoc` is the intended main board. `PCB1.PcbDoc` was an erroneous older board that the project owner had already removed, so its stale project entry was removed as well. External Altium integrated-library references are not required for this project handoff and were removed from the project file. Personal identifiers and local computer paths were redacted from the staged PCB copy. The native PCB document was not opened in Altium after redaction, so review it in Altium before manufacturing. The original ZIP was left unchanged.
-
-## License
-
-No license has been assigned. Add one only after confirming the rights and terms for sharing the firmware, Altium design, and report materials.
