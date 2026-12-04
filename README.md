@@ -55,12 +55,12 @@ See [the wiring guide](docs/wiring.md) and [the main-board schematic image](docs
 | Signal | ESP32 connection |
 |---|---:|
 | DHT22 data | GPIO 4 |
-| MQ-2 analog output | GPIO 34, through the divider shown in the schematic |
+| MQ-2 analog output | GPIO 34 |
 | Flame sensor analog output | GPIO 35 |
 | Alarm LED | GPIO 25 |
 | Buzzer driver | GPIO 26 |
 | Wi-Fi status LED | GPIO 27 |
-| OLED SDA / SCL | GPIO 21 / GPIO 22; verify the board wiring |
+| OLED SDA / SCL | GPIO 21 / GPIO 22 |
 
 ### PCB images
 
