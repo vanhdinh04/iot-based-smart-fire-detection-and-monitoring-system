@@ -46,8 +46,6 @@ docs/images/                  Schematic and PCB reference images
 - OV2640 camera module
 - Stable 5 V supply suitable for the camera board
 
-The exact ESP32 and ESP32-CAM board variants, supply current, and board-package version still need to be recorded. Confirm the board markings before selecting targets in Arduino IDE.
-
 ## Wiring
 
 See [the wiring guide](docs/wiring.md) and [the main-board schematic image](docs/images/main_board_schematic.jpg). The pin table reflects the current firmware and supplied schematic. Check it against the physical board before powering the circuit.
@@ -82,7 +80,6 @@ See [the wiring guide](docs/wiring.md) and [the main-board schematic image](docs
 
 ![PCB 3D bottom view](docs/images/pcb_3d_bottom.jpg)
 
-The PCB preview images have been prepared to hide visible personal identifiers. Component and signal labels remain part of the original board design.
 
 ## Software requirements
 
@@ -90,8 +87,6 @@ The PCB preview images have been prepared to hide visible personal identifiers. 
 - Espressif ESP32 board package
 - Sensor-node libraries: Blynk, PubSubClient, Adafruit GFX Library, Adafruit SSD1306, and DHT sensor library
 - Camera-node libraries: PubSubClient and ESP Mail Client; `esp_camera` comes with the ESP32 board package
-
-Record the exact versions used to build each sketch. They have not been supplied with the source files yet.
 
 ## Configure and run
 
@@ -105,8 +100,6 @@ Record the exact versions used to build each sketch. They have not been supplied
 8. Compile and upload `esp32_cam_node.ino` to the camera board.
 9. Open Serial Monitor at 115200 baud and check Wi-Fi, MQTT, and Blynk status.
 10. Confirm the Blynk virtual pins and MQTT topics below match your cloud configuration.
-
-The `.gitignore` excludes `secrets.h`. Do not place real credentials in the example headers, screenshots, PDF, firmware binaries, or commit history. Credentials previously present in source material should be revoked or replaced before use.
 
 ## MQTT topics and Blynk pins
 
