@@ -1,0 +1,12 @@
+# Local secrets: copy secrets.example.h to secrets.h and fill it locally
+**/secrets.h
+**/secrets.local.h
+
+# IDE and generated build files
+.vscode/
+.idea/
+*.bin
+*.elf
+*.map
+*.o
+*.d
