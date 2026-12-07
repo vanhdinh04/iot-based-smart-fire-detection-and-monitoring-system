@@ -25,7 +25,7 @@ firmware/esp32_sensor_node/   Main ESP32 sensor and alarm firmware
 firmware/esp32_cam_node/      ESP32-CAM firmware
 firmware/*/secrets.example.h  Safe configuration templates
 hardware/altium/              Sanitized Altium project, schematic, and PCB files
-docs/images/                  Schematic and PCB reference images
+docs/images/                  Architecture, PCB references, and demonstration photos
 ```
 
 ## Hardware
@@ -80,6 +80,33 @@ See [the wiring guide](docs/wiring.md) and [the main-board schematic image](docs
 
 ![PCB 3D bottom view](docs/images/pcb_3d_bottom.jpg)
 
+## Prototype Demonstration
+
+These photographs document the assembled hardware, bench tests, dashboard views, and fire-notification flow. The repository copies have been re-encoded to strip original camera metadata. Visible identifying details on the PCB and in the email screenshot have been masked; the original source images were left unchanged.
+
+### Assembled Hardware
+
+| PCB front side | PCB with ESP32-CAM | PCB reverse side |
+|:---:|:---:|:---:|
+| ![Assembled PCB, front side](docs/images/demo/hardware/pcb_front.jpg) | ![Main PCB connected with the ESP32-CAM node](docs/images/demo/hardware/pcb_with_esp32_cam.jpg) | ![Assembled PCB, reverse side](docs/images/demo/hardware/pcb_back.jpg) |
+
+### Test Evidence
+
+| Normal operation | Flame detection test |
+|:---:|:---:|
+| ![System operating under normal conditions](docs/images/demo/tests/normal_operation.jpg) | ![System response during a flame detection test](docs/images/demo/tests/flame_detection.jpg) |
+
+### Blynk Dashboards
+
+| Mobile dashboard | Web dashboard |
+|:---:|:---:|
+| ![Blynk mobile dashboard](docs/images/demo/dashboards/blynk_mobile.jpg) | ![Blynk web dashboard](docs/images/demo/dashboards/blynk_web.jpg) |
+
+### Fire Notification and Camera Capture
+
+| Email alert | ESP32-CAM scene image |
+|:---:|:---:|
+| ![Fire alert email with personal details redacted](docs/images/demo/alerts/fire_email.jpg) | ![Scene image captured by the ESP32-CAM during a fire alert](docs/images/demo/alerts/esp32cam_scene.jpg) |
 
 ## Software requirements
 
